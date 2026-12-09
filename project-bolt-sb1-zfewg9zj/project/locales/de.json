@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "siteName": "Sazam Tecnologia",
+    "tagline": "Eine Idee, die ein Projekt wurde. Eine Reise, die Geschichte wurde."
+  },
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "products": "Produkte",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "menu": "Navigationsmenü öffnen",
+    "language": "Sprache wählen",
+    "ariaMain": "Hauptnavigation",
+    "brandAlt": "Sazam Tecnologia"
+  },
+  "home": {
+    "badge": "Sazam kehrt zurück",
+    "title": "SAZAM IST ZURÜCK.",
+    "subtitle": "Eine neue Identität, eine neue Vision und neue Wege für die Technologie. Wir bereiten unsere Rückkehr vor.",
+    "officialReturn": "Offizielle Rückkehr",
+    "aboutTitle": "Was ist Sazam",
+    "aboutText1": "Sazam Tecnologia ist ein Technologieprojekt, das sich der Entwicklung wirklich nützlicher digitaler Lösungen widmet. Wir begannen als eine Idee, wuchsen durch Träume und machten aus Herausforderungen Erkenntnisse.",
+    "aboutText2": "Unsere Arbeit wird von Forschung, Entwicklung und der Überzeugung angetrieben, dass Technologie Menschen verbinden und neue Wege eröffnen kann.",
+    "productsTitle": "Produkte und Projekte",
+    "productsText": "Initiativen, die Teil der Geschichte von Sazam und unserer Zukunft sind.",
+    "newsTitle": "Neuigkeiten",
+    "newsText": "Sazam bereitet seine offizielle Rückkehr vor. Folgen Sie unseren Kanälen, um kommende Ankündigungen zu erhalten.",
+    "ctaTitle": "Lernen Sie Sazam kennen",
+    "ctaText": "Entdecken Sie unsere Geschichte, unsere Vision und die Projekte, die wir für 2027 vorbereiten.",
+    "ctaPrimary": "Über Sazam",
+    "ctaSecondary": "Kontaktieren Sie uns"
+  },
+  "countdown": {
+    "title": "Countdown bis zur Rückkehr",
+    "days": "Tage",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "returnedTitle": "Sazam ist zurück.",
+    "returnedText": "Sazam ist offiziell zurück. Eine neue Ära beginnt jetzt."
+  },
+  "about": {
+    "title": "Über Sazam",
+    "lead": "Erfahren Sie mehr über Geschichte, Zweck und Ausrichtung des Projekts.",
+    "historyTitle": "Geschichte",
+    "historyText1": "Sazam Tecnologia entstand aus einer Idee: technologische Lösungen mit echtem Nutzen zu entwickeln, die Menschen verbinden und Projekte in Werkzeuge verwandeln, die einen Unterschied machen.",
+    "historyText2": "Auf seinem Weg widmete sich Sazam der Forschung und der Entwicklung eigener Initiativen und meisterte Herausforderungen, die Hingabe, Lernen, Kreativität und Ausdauer erforderten.",
+    "historyText3": "Nach einer Pause bereitet sich Sazam darauf vor, ab dem 1. Januar 2027 ein neues Kapitel zu beginnen – mit erneuerter Identität und einer erneuerten Vision für Technologie.",
+    "proposalTitle": "Zweck",
+    "proposalText1": "Sazam ist ein Technologieprojekt. Unser Fokus liegt auf digitaler Entwicklung, Technologielösungen, Forschung und Innovation.",
+    "proposalText2": "Wir sind keine Werbeagentur und kein generischer Dienstleister: Wir sind Entwickler eigener digitaler Produkte, angetrieben von Neugier und Zielstrebigkeit.",
+    "goalsTitle": "Ziele",
+    "goalsList1": "Digitale Produkte mit echtem Nutzen entwickeln.",
+    "goalsList2": "In Forschung, Experimentieren und kontinuierliches Lernen investieren.",
+    "goalsList3": "Technologie mit eigener Identität und Zukunftsvision bauen.",
+    "goalsList4": "Die Tätigkeit 2027 auf einer soliden, erneuerten Basis wieder aufnehmen.",
+    "positioningTitle": "Ausrichtung",
+    "positioningText": "Technologie, Innovation, digitale Entwicklung und Zukunftsvision. Diese vier Säulen leiten jede Entscheidung der neuen Phase von Sazam."
+  },
+  "products": {
+    "title": "Produkte und Projekte",
+    "lead": "Initiativen, die Sazam im Laufe seiner Geschichte entwickelt hat.",
+    "statusPreparing": "Rückkehr 2027",
+    "statusAvailable": "Verfügbar",
+    "workspaceTag": "Produktivität",
+    "workspaceDesc": "Sazam Workspace war eine Initiative mit Fokus auf Organisation und Produktivität, entwickelt um Arbeitswerkzeuge an einem Ort zu vereinen.",
+    "workspaceStatus": "In Vorbereitung auf die Rückkehr",
+    "aiTag": "Künstliche Intelligenz",
+    "aiDesc": "Sazam AI war Sazams Exploration im Bereich der künstlichen Intelligenz und intelligenter digitaler Erlebnisse.",
+    "aiStatus": "In Vorbereitung auf die Rückkehr",
+    "mapsTag": "Karten und Standort",
+    "mapsDesc": "Sazam Maps war ein Karten- und Standortprojekt, entwickelt um neue Formen der Navigation und Entdeckung zu erforschen.",
+    "mapsStatus": "In Vorbereitung auf die Rückkehr",
+    "noteText": "Die oben genannten Informationen spiegeln den historischen Verlauf der Projekte wider. Neue Details werden zur offiziellen Rückkehr von Sazam bekannt gegeben."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "lead": "Erreichen Sie Sazam Tecnologia über die offiziellen Kanäle.",
+    "instagramTitle": "Instagram",
+    "instagramHandle": "@sazamtecnologia",
+    "instagramAction": "Instagram-Profil öffnen",
+    "emailTitle": "E-Mail",
+    "emailAction": "Nachricht per E-Mail senden",
+    "responseNote": "Wir beantworten Nachrichten zu Presse, Partnerschaften und institutionellen Angelegenheiten so schnell wie möglich."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "lead": "Wie wir mit Informationen auf der Website von Sazam Tecnologia umgehen.",
+    "updated": "Zuletzt aktualisiert: Dezember 2026",
+    "dataTitle": "Daten, die erhoben werden können",
+    "dataText": "Dies ist eine institutionelle Website, die darauf ausgelegt ist, möglichst wenige Informationen zu erfassen. Lokal in Ihrem Browser gespeichert werden können: Ihre Sprachpräferenz und Ihr Cookie-Einwilligungsprotokoll. Wir erheben keine personenbezogenen Daten wie Name, Adresse oder Telefonnummer über diese Website.",
+    "purposeTitle": "Zweck der Erhebung",
+    "purposeText": "Die gespeicherten Informationen dienen ausschließlich dazu, Ihre Präferenzen (wie die gewählte Sprache) zu speichern und Ihre Entscheidung über Cookies zu protokollieren, gemäß der LGPD (brasilianisches Datenschutzgesetz).",
+    "cookiesTitle": "Verwendung von Cookies",
+    "cookiesText": "Wir verwenden ausschließlich notwendige Cookies für den Betrieb der Website. Analyse- und Werbecookies bleiben deaktiviert, bis Sie über den Cookie-Hinweis eine gültige Einwilligung erteilen. Sie können Ihre Entscheidung jederzeit über den Einstellungen-Button im Fußbereich ändern.",
+    "sharingTitle": "Weitergabe von Informationen",
+    "sharingText": "Wir verkaufen, vermieten oder teilen Ihre Informationen nicht zu kommerziellen Zwecken mit Dritten.",
+    "rightsTitle": "Nutzerrechte (LGPD)",
+    "rightsList1": "Die Existenz einer Datenverarbeitung bestätigen.",
+    "rightsList2": "Über Sie gespeicherte Daten einsehen und korrigieren.",
+    "rightsList3": "Die Löschung personenbezogener Daten verlangen, sofern anwendbar.",
+    "rightsList4": "Die Einwilligung jederzeit widerrufen.",
+    "contactTitle": "Kontakt",
+    "contactText": "Für datenschutzbezogene Anliegen wenden Sie sich an die unten stehende E-Mail-Adresse."
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "lead": "Regeln für die Nutzung der Website von Sazam Tecnologia.",
+    "updated": "Zuletzt aktualisiert: Dezember 2026",
+    "acceptanceTitle": "Annahme",
+    "acceptanceText": "Mit dem Zugriff auf und der Nutzung dieser Website stimmen Sie diesen Nutzungsbedingungen zu. Wenn Sie nicht einverstanden sind, nutzen Sie die Website bitte nicht.",
+    "sitePurposeTitle": "Über die Website",
+    "sitePurposeText": "Dies ist die institutionelle Website von Sazam Tecnologia, die das Projekt, seine Produkte und Initiativen vorstellt. Die Inhalte sind informativ und können ohne vorherige Ankündigung geändert werden.",
+    "useTitle": "Zulässige Nutzung",
+    "useText": "Sie können auf die Inhalte dieser Website zugreifen und sie zu informativen und nicht-kommerziellen Zwecken mit entsprechender Quellenangabe teilen. Es ist untersagt, die Website für rechtswidrige Praktiken zu nutzen, ihre Sicherheit zu beeinträchtigen oder ihre Inhalte irreführend zu reproduzieren.",
+    "ipTitle": "Geistiges Eigentum",
+    "ipText": "Die Marke Sazam, das Logo, die Produktnamen und alle Inhalte dieser Website gehören Sazam Tecnologia und dürfen ohne Genehmigung nicht verwendet werden.",
+    "availabilityTitle": "Verfügbarkeit",
+    "availabilityText": "Wir bemühen uns, die Website verfügbar und aktuell zu halten, garantieren aber keinen unterbrechungsfreien Betrieb oder die Abwesenheit von Fehlern.",
+    "changesTitle": "Änderungen",
+    "changesText": "Diese Bedingungen können periodisch aktualisiert werden. Die aktuelle Version wird immer auf dieser Seite veröffentlicht.",
+    "contactTitle": "Kontakt",
+    "contactText": "Fragen zu diesen Bedingungen können an die unten stehende E-Mail-Adresse gesendet werden."
+  },
+  "notfound": {
+    "title": "Seite nicht gefunden",
+    "code": "404",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "action": "Zurück zur Startseite"
+  },
+  "cookies": {
+    "bannerAria": "Cookie-Hinweis",
+    "title": "Cookies und Datenschutz",
+    "message": "Wir verwenden Cookies, um den Betrieb der Website zu gewährleisten und Ihre Erfahrung zu verbessern. Sie können nicht notwendige Cookies akzeptieren oder ablehnen.",
+    "privacyLink": "Datenschutzerklärung",
+    "acceptAll": "Alle akzeptieren",
+    "rejectNonEssential": "Nicht notwendige ablehnen",
+    "customize": "Anpassen",
+    "prefsTitle": "Cookie-Einstellungen",
+    "prefsIntro": "Wählen Sie, welche Cookie-Kategorien verwendet werden dürfen. Streng notwendige Cookies bleiben immer aktiv.",
+    "alwaysActive": "Immer aktiv",
+    "savePrefs": "Einstellungen speichern",
+    "categories": {
+      "necessary": {
+        "title": "Streng notwendig",
+        "description": "Essenziell für den Betrieb der Website, wie die gewählte Sprache und Ihr Einwilligungsprotokoll. Können nicht deaktiviert werden."
+      },
+      "preferences": {
+        "title": "Präferenzen",
+        "description": "Speichern Entscheidungen, die Ihr Surferlebnis verbessern, wie Anzeigeeinstellungen."
+      },
+      "analytics": {
+        "title": "Analyse und Statistik",
+        "description": "Messen aggregiert, wie die Website genutzt wird. Bleiben deaktiviert, bis Sie zustimmen."
+      }
+    }
+  },
+  "footer": {
+    "products": "Produkte",
+    "company": "Unternehmen",
+    "legal": "Rechtliches",
+    "prefs": "Cookie-Einstellungen",
+    "rights": "Alle Rechte vorbehalten.",
+    "backNotice": "Sazam kehrt am 1. Januar 2027 zurück."
+  },
+  "products_old": {
+    "workspace": "Sazam Workspace",
+    "ai": "Sazam AI",
+    "maps": "Sazam Maps"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "siteName": "Sazam Tecnologia",
+    "tagline": "一个成为项目的想法。一段成为历史的旅程。"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "products": "产品",
+    "contact": "联系",
+    "privacy": "隐私",
+    "terms": "条款",
+    "menu": "打开导航菜单",
+    "language": "选择语言",
+    "ariaMain": "主导航",
+    "brandAlt": "Sazam Tecnologia"
+  },
+  "home": {
+    "badge": "Sazam 即将回归",
+    "title": "SAZAM 回归了。",
+    "subtitle": "全新的身份、全新的视野和全新的科技之路。我们正在准备回归。",
+    "officialReturn": "正式回归",
+    "aboutTitle": "Sazam 是什么",
+    "aboutText1": "Sazam Tecnologia 是一个科技项目，致力于开发真正实用的数字解决方案。我们从想法起步，在梦想中成长，并将挑战转化为经验。",
+    "aboutText2": "我们的工作以研究、开发和一种信念为动力：科技能够拉近人与人的距离，开辟新的道路。",
+    "productsTitle": "产品与项目",
+    "productsText": "这些举措是 Sazam 历史和未来的组成部分。",
+    "newsTitle": "动态",
+    "newsText": "Sazam 正在为正式回归做准备。请关注我们的渠道以获取最新消息。",
+    "ctaTitle": "了解 Sazam",
+    "ctaText": "探索我们的故事、愿景，以及我们正在为 2027 年准备的项目。",
+    "ctaPrimary": "关于 Sazam",
+    "ctaSecondary": "联系我们"
+  },
+  "countdown": {
+    "title": "回归倒计时",
+    "days": "天",
+    "hours": "时",
+    "minutes": "分",
+    "seconds": "秒",
+    "returnedTitle": "Sazam 已回归。",
+    "returnedText": "Sazam 正式回归。新时代从此开始。"
+  },
+  "about": {
+    "title": "关于 Sazam",
+    "lead": "了解项目的历史、宗旨与定位。",
+    "historyTitle": "历史",
+    "historyText1": "Sazam Tecnologia 诞生于一个想法：构建真正实用的科技解决方案，拉近人与人的距离，并将项目转化为能够带来改变的工具。",
+    "historyText2": "在发展历程中，Sazam 专注于自主计划的研究与开发，面对的挑战需要奉献、学习、创造力和毅力。",
+    "historyText3": "经过一段暂停期，Sazam 正在准备从 2027 年 1 月 1 日开启新的篇章——以全新的身份和全新的科技视野。",
+    "proposalTitle": "宗旨",
+    "proposalText1": "Sazam 是一个科技项目。我们专注于数字开发、科技解决方案、研究和创新。",
+    "proposalText2": "我们不是广告代理公司，也不是普通的服务提供商：我们是自主数字产品的缔造者，由好奇心和使命感驱动。",
+    "goalsTitle": "目标",
+    "goalsList1": "开发真正实用的数字产品。",
+    "goalsList2": "投入研究、实验和持续学习。",
+    "goalsList3": "打造具有自身身份和未来视野的科技。",
+    "goalsList4": "在 2027 年以坚实而全新的基础恢复运营。",
+    "positioningTitle": "定位",
+    "positioningText": "科技、创新、数字开发和未来视野。这四大支柱指引着 Sazam 新阶段的每一个决定。"
+  },
+  "products": {
+    "title": "产品与项目",
+    "lead": "Sazam 在其历史中构建的自主计划。",
+    "statusPreparing": "2027 年回归",
+    "statusAvailable": "可用",
+    "workspaceTag": "效率办公",
+    "workspaceDesc": "Sazam Workspace 是一项专注于组织与效率的计划，旨在将工作工具汇集于一处。",
+    "workspaceStatus": "正在为回归做准备",
+    "aiTag": "人工智能",
+    "aiDesc": "Sazam AI 代表了 Sazam 对人工智能和智能数字体验的探索。",
+    "aiStatus": "正在为回归做准备",
+    "mapsTag": "地图与定位",
+    "mapsDesc": "Sazam Maps 是一个地图与定位项目，旨在探索导航与发现的新方式。",
+    "mapsStatus": "正在为回归做准备",
+    "noteText": "以上信息反映项目的历史记录。更多细节将在 Sazam 正式回归时公布。"
+  },
+  "contact": {
+    "title": "联系",
+    "lead": "通过官方渠道与 Sazam Tecnologia 联系。",
+    "instagramTitle": "Instagram",
+    "instagramHandle": "@sazamtecnologia",
+    "instagramAction": "打开 Instagram 主页",
+    "emailTitle": "电子邮件",
+    "emailAction": "通过电子邮件发送消息",
+    "responseNote": "我们会尽快回复与媒体、合作及机构事务相关的消息。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lead": "我们如何处理 Sazam Tecnologia 网站上的信息。",
+    "updated": "最后更新：2026 年 12 月",
+    "dataTitle": "可能收集的数据",
+    "dataText": "这是一个机构网站，设计上尽可能少收集信息。您的浏览器本地可能存储：您的语言偏好和您的 cookie 同意记录。我们不通过本网站收集姓名、地址或电话等个人数据。",
+    "purposeTitle": "收集目的",
+    "purposeText": "存储的信息仅用于记住您的偏好（例如所选语言）以及记录您对 cookie 的决定，符合《巴西通用数据保护法》（LGPD）。",
+    "cookiesTitle": "Cookie 的使用",
+    "cookiesText": "我们使用网站运行所必需的 cookie。在您通过 cookie 通知提供有效同意之前，分析和广告类 cookie 保持停用。您可以随时通过页脚的偏好设置按钮更改您的决定。",
+    "sharingTitle": "信息共享",
+    "sharingText": "我们不会为商业目的向第三方出售、出租或共享您的信息。",
+    "rightsTitle": "用户权利（LGPD）",
+    "rightsList1": "确认数据处理的存在的权利。",
+    "rightsList2": "访问和更正所保存的关于您的数据。",
+    "rightsList3": "在适用的情况下请求删除个人数据。",
+    "rightsList4": "随时撤回同意。",
+    "contactTitle": "联系",
+    "contactText": "如有与隐私相关的事宜，请通过下面的电子邮件与我们联系。"
+  },
+  "terms": {
+    "title": "使用条款",
+    "lead": "使用 Sazam Tecnologia 网站的规则。",
+    "updated": "最后更新：2026 年 12 月",
+    "acceptanceTitle": "接受",
+    "acceptanceText": "访问和使用本网站，即表示您同意这些使用条款。如果您不同意，请勿使用本网站。",
+    "sitePurposeTitle": "关于本网站",
+    "sitePurposeText": "这是 Sazam Tecnologia 的机构网站，用于介绍项目、其产品和各项计划。内容仅供参考，可能在不另行通知的情况下更改。",
+    "useTitle": "允许的使用",
+    "useText": "您可以为信息性和非商业目的访问和分享本网站的内容，并保留相应的来源引用。禁止将本网站用于非法活动、试图破坏其安全或以误导方式复制其内容。",
+    "ipTitle": "知识产权",
+    "ipText": "Sazam 品牌、徽标、产品名称和本网站的所有内容均归 Sazam Tecnologia 所有，未经授权不得使用。",
+    "availabilityTitle": "可用性",
+    "availabilityText": "我们努力保持网站的可用性和更新，但不保证不间断运行或没有错误。",
+    "changesTitle": "变更",
+    "changesText": "这些条款可能会定期更新。当前版本将始终发布在本页面上。",
+    "contactTitle": "联系",
+    "contactText": "关于这些条款的疑问可发送至下面的电子邮件。"
+  },
+  "notfound": {
+    "title": "页面未找到",
+    "code": "404",
+    "text": "您要查找的页面不存在或已被移动。",
+    "action": "返回首页"
+  },
+  "cookies": {
+    "bannerAria": "Cookie 通知",
+    "title": "Cookie 与隐私",
+    "message": "我们使用 cookie 以确保网站正常运行并改善您的体验。您可以接受或拒绝非必要的 cookie。",
+    "privacyLink": "隐私政策",
+    "acceptAll": "全部接受",
+    "rejectNonEssential": "拒绝非必要项",
+    "customize": "自定义",
+    "prefsTitle": "Cookie 偏好设置",
+    "prefsIntro": "选择可以使用哪些类别的 cookie。严格必要的 cookie 始终保持启用。",
+    "alwaysActive": "始终启用",
+    "savePrefs": "保存偏好设置",
+    "categories": {
+      "necessary": {
+        "title": "严格必要",
+        "description": "网站运行所必需，例如所选语言和您的同意记录。无法禁用。"
+      },
+      "preferences": {
+        "title": "偏好设置",
+        "description": "帮助记住能改善您浏览体验的选择，例如显示偏好。"
+      },
+      "analytics": {
+        "title": "分析与统计",
+        "description": "以汇总方式衡量网站的使用情况。在您同意之前保持停用。"
+      }
+    }
+  },
+  "footer": {
+    "products": "产品",
+    "company": "公司",
+    "legal": "法律",
+    "prefs": "Cookie 偏好设置",
+    "rights": "版权所有。",
+    "backNotice": "Sazam 将于 2027 年 1 月 1 日回归。"
+  },
+  "products_old": {
+    "workspace": "Sazam Workspace",
+    "ai": "Sazam AI",
+    "maps": "Sazam Maps"
+  }
+}
