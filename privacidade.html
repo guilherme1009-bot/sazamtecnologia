@@ -1,73 +1,855 @@
-<!doctype html>
+```html
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Política de Privacidade — Sazam Tecnologia e Sazam Workspace</title>
-  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon-dark.svg">
-  <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Política de Privacidade — Sazam Tecnologia</title>
+
+    <meta name="description" content="Conheça a Política de Privacidade da Sazam Tecnologia e do Sazam Workspace. Saiba como coletamos, utilizamos, armazenamos e protegemos seus dados pessoais.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" type="image/svg+xml" href="/sazamlogo.svg">
+
+    <style>
+        :root {
+            --primary: #0055d8;
+            --text: #202124;
+            --muted: #5f6368;
+            --background: #f4f6f9;
+            --surface: #ffffff;
+            --border: #e3e7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 32px 18px;
+            background: var(--background);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 42px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 25px;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 30px;
+            line-height: 1.3;
+        }
+
+        .updated {
+            margin-bottom: 32px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        h2 {
+            margin-top: 32px;
+            margin-bottom: 12px;
+            font-size: 19px;
+            line-height: 1.4;
+        }
+
+        p {
+            margin: 12px 0;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: var(--primary);
+            overflow-wrap: anywhere;
+        }
+
+        code {
+            padding: 2px 5px;
+            background: #f0f2f5;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+            font-size: 0.9em;
+            overflow-wrap: anywhere;
+        }
+
+        .notice {
+            margin-top: 25px;
+            padding: 16px 18px;
+            background: #f4f7fc;
+            border-left: 4px solid var(--primary);
+            border-radius: 6px;
+        }
+
+        footer {
+            margin-top: 42px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 14px 10px;
+            }
+
+            .container {
+                padding: 24px 19px;
+                border-radius: 10px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <main style="max-width:900px;margin:40px auto;padding:24px;line-height:1.75">
-    <p><a href="index.html">← Voltar para Sazam Tecnologia</a></p>
+
+<main class="container">
+
+    <a class="back-link" href="https://sazamtecnologia.site">
+        ← Voltar para Sazam Tecnologia
+    </a>
+
     <h1>Política de Privacidade — Sazam Tecnologia e Sazam Workspace</h1>
-    <p><strong>Última atualização:</strong> 29 de dezembro de 2026</p>
+
+    <p class="updated">
+        Última atualização: 29 de dezembro de 2026
+    </p>
+
+    <p>
+        A Sazam Tecnologia respeita a privacidade dos usuários e reconhece
+        a importância da proteção dos dados pessoais. Esta Política de
+        Privacidade explica quais informações podem ser coletadas,
+        utilizadas, armazenadas, compartilhadas e eliminadas durante
+        a utilização de nossos sites e serviços.
+    </p>
+
+    <p>
+        O tratamento de dados pessoais é realizado de acordo com a
+        legislação aplicável, especialmente a Lei Geral de Proteção de
+        Dados Pessoais (LGPD — Lei nº 13.709/2018), além das políticas
+        aplicáveis dos serviços de terceiros utilizados pela plataforma.
+    </p>
+
 
     <h2>1. Identificação do controlador e escopo</h2>
-    <p>Esta Política de Privacidade descreve como a <strong>Sazam Tecnologia</strong> coleta, utiliza, armazena, protege e elimina dados pessoais nos sites <strong>https://sazamtecnologia.site</strong> e <strong>https://sazamtecnologia.site</strong> (aplicativo <strong>Sazam Workspace</strong>), em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) e com as políticas dos Serviços de API do Google.</p>
+
+    <p>
+        Esta Política de Privacidade descreve como a Sazam Tecnologia
+        coleta, utiliza, armazena, protege e elimina dados pessoais
+        relacionados aos seguintes ambientes:
+    </p>
+
+    <ul>
+        <li>
+            Site institucional:
+            <a href="https://sazamtecnologia.site">
+                https://sazamtecnologia.site
+            </a>
+        </li>
+
+        <li>
+            Aplicativo Sazam Workspace:
+            <a href="https://sazamtecnologia.site">
+                https://sazamtecnologia.site
+            </a>
+        </li>
+    </ul>
+
+    <p>
+        Para os fins desta Política, considera-se controlador a pessoa
+        natural ou jurídica responsável pelas decisões referentes ao
+        tratamento dos dados pessoais realizados no âmbito dos serviços.
+    </p>
+
+    <!--
+        ANTES DA PUBLICAÇÃO:
+        Identificar o nome completo ou a razão social do controlador
+        legalmente responsável pela Sazam Tecnologia, conforme a
+        estrutura efetiva da operação. Não publicar sem essa verificação.
+    -->
+
+    <p>
+        A Sazam Tecnologia é a identificação utilizada para apresentar
+        os serviços e projetos descritos neste documento. A identificação
+        jurídica do controlador responsável deverá constar nos dados
+        institucionais correspondentes.
+    </p>
+
+    <p>
+        Esta Política abrange os dados tratados durante o acesso aos sites,
+        a criação e utilização de contas, o uso das funcionalidades do
+        Sazam Workspace, a integração opcional com serviços do Google
+        e os contatos realizados com a equipe responsável.
+    </p>
+
 
     <h2>2. Quais dados coletamos</h2>
+
+    <p>
+        Os dados tratados podem variar de acordo com as funcionalidades
+        utilizadas pelo usuário. A coleta é limitada às informações
+        necessárias para disponibilizar os serviços, manter seu
+        funcionamento e atender às solicitações realizadas.
+    </p>
+
     <ul>
-      <li><strong>Dados de cadastro e autenticação:</strong> nome, endereço de e-mail, foto de perfil e identificador único gerados ao criar conta com e-mail/senha ou ao entrar com sua Conta Google.</li>
-      <li><strong>Conteúdo criado pelo usuário:</strong> documentos, notas, tarefas, projetos, planilhas, apresentações, preferências de interface e configurações de notificação salvos no Sazam Workspace.</li>
-      <li><strong>Dados técnicos e de navegação:</strong> tipo de navegador, idioma selecionado, registros técnicos de erro e preferências salvas localmente para manter sua sessão ativa e o tema escolhido.</li>
-      <li><strong>Dados de contato direto:</strong> nome, e-mail e mensagem enviados voluntariamente por você nos formulários de contato ou por e-mail de suporte.</li>
+        <li>
+            <strong>Dados de cadastro e autenticação:</strong>
+            nome, endereço de e-mail, foto de perfil e identificador
+            único associados à criação de uma conta por e-mail e senha
+            ou ao acesso por meio de uma Conta Google.
+        </li>
+
+        <li>
+            <strong>Conteúdo criado pelo usuário:</strong>
+            documentos, notas, tarefas, projetos, planilhas,
+            apresentações, preferências de interface e configurações
+            de notificação salvos no Sazam Workspace.
+        </li>
+
+        <li>
+            <strong>Dados técnicos e de navegação:</strong>
+            tipo de navegador, idioma selecionado, registros técnicos
+            de erro e preferências salvas localmente para manter a
+            sessão ativa e o tema escolhido.
+        </li>
+
+        <li>
+            <strong>Dados de contato direto:</strong>
+            nome, endereço de e-mail e mensagem enviados voluntariamente
+            pelo usuário por meio dos formulários de contato ou dos
+            canais de suporte por e-mail.
+        </li>
+
+        <li>
+            <strong>Dados relacionados a integrações:</strong>
+            informações estritamente necessárias para permitir o
+            funcionamento das integrações opcionais ativadas pelo
+            próprio usuário, conforme as permissões concedidas.
+        </li>
     </ul>
+
+    <p>
+        A Sazam Tecnologia não pretende coletar informações pessoais
+        além daquelas necessárias para as finalidades informadas nesta
+        Política. Caso uma nova funcionalidade demande dados adicionais,
+        as informações pertinentes deverão ser apresentadas ao usuário
+        antes ou durante sua utilização.
+    </p>
+
 
     <h2>3. Cookies e armazenamento local</h2>
-    <p>Utilizamos cookies e tecnologias equivalentes de armazenamento do navegador (<code>localStorage</code> e <code>sessionStorage</code>) nas seguintes categorias:</p>
+
+    <p>
+        Utilizamos cookies e tecnologias equivalentes de armazenamento
+        do navegador, incluindo <code>localStorage</code> e
+        <code>sessionStorage</code>, para permitir o funcionamento
+        adequado dos serviços e preservar determinadas preferências.
+    </p>
+
+    <p>Essas tecnologias podem ser utilizadas nas seguintes categorias:</p>
+
     <ul>
-      <li><strong>Cookies e armazenamento estritamente necessários:</strong> mantêm sua sessão autenticada, preservam o idioma escolhido, registram sua decisão no aviso de cookies e guardam temporariamente o token OAuth da sessão no próprio navegador quando você conecta o Gmail.</li>
-      <li><strong>Preferências de interface:</strong> salvam tema claro ou escuro, filtros de visualização e preferência local de notificações.</li>
-      <li><strong>Gerenciamento no navegador:</strong> você pode bloquear ou apagar cookies e dados de sites a qualquer momento nas configurações do seu navegador. A desativação de itens essenciais pode impedir o login contínuo na plataforma.</li>
+        <li>
+            <strong>Cookies e armazenamento estritamente necessários:</strong>
+            mantêm a sessão autenticada, preservam o idioma escolhido,
+            registram a decisão do usuário no aviso de cookies e guardam
+            temporariamente o token OAuth da sessão no próprio navegador
+            quando ocorre a conexão opcional com o Gmail.
+        </li>
+
+        <li>
+            <strong>Preferências de interface:</strong>
+            salvam configurações como tema claro ou escuro, filtros
+            de visualização e preferência local de notificações.
+        </li>
+
+        <li>
+            <strong>Gerenciamento no navegador:</strong>
+            o usuário pode bloquear ou apagar cookies e dados de sites
+            a qualquer momento nas configurações do navegador.
+        </li>
     </ul>
+
+    <p>
+        A desativação ou remoção de determinados dados locais pode
+        prejudicar funcionalidades essenciais, incluindo a manutenção
+        da sessão autenticada e a preservação de preferências.
+    </p>
+
+    <p>
+        O armazenamento local é realizado no ambiente do navegador
+        utilizado pelo usuário. A exclusão desses dados nas configurações
+        do navegador não significa, necessariamente, que os dados
+        armazenados na infraestrutura do serviço também tenham sido
+        eliminados.
+    </p>
+
 
     <h2>4. Finalidades e bases legais (LGPD)</h2>
+
+    <p>
+        Os dados pessoais são tratados para finalidades determinadas,
+        legítimas e compatíveis com a utilização dos serviços.
+        O tratamento poderá ocorrer com fundamento nas seguintes
+        hipóteses legais, conforme a situação concreta:
+    </p>
+
     <ul>
-      <li><strong>Execução de contrato:</strong> autenticar seu acesso, salvar e sincronizar seus arquivos de trabalho e executar as ações solicitadas por você na plataforma.</li>
-      <li><strong>Consentimento:</strong> conectar sua Conta Google e os escopos opcionais do Gmail, bem como ativar notificações no navegador.</li>
-      <li><strong>Legítimo interesse e segurança:</strong> prevenir abuso, restringir o painel administrativo apenas ao administrador autorizado e manter a estabilidade técnica do serviço.</li>
+        <li>
+            <strong>Execução de contrato e procedimentos preliminares:</strong>
+            autenticar o acesso, criar e administrar contas, salvar e
+            sincronizar arquivos de trabalho e executar as ações
+            solicitadas pelo usuário na plataforma.
+        </li>
+
+        <li>
+            <strong>Consentimento:</strong>
+            conectar voluntariamente a Conta Google, utilizar os
+            escopos opcionais do Gmail e ativar funcionalidades
+            opcionais, como notificações no navegador, quando aplicável.
+        </li>
+
+        <li>
+            <strong>Legítimo interesse:</strong>
+            proteger a plataforma, prevenir abusos, restringir o painel
+            administrativo ao administrador autorizado e manter a
+            estabilidade técnica do serviço, observados os direitos
+            e as expectativas legítimas dos titulares.
+        </li>
+
+        <li>
+            <strong>Cumprimento de obrigação legal ou regulatória:</strong>
+            conservar ou disponibilizar informações quando houver
+            obrigação legal ou determinação válida de autoridade
+            competente.
+        </li>
+
+        <li>
+            <strong>Exercício regular de direitos:</strong>
+            utilizar informações estritamente necessárias para
+            o exercício de direitos em procedimentos judiciais,
+            administrativos ou arbitrais, quando aplicável.
+        </li>
     </ul>
+
+    <p>
+        A utilização de uma base legal depende da finalidade e das
+        circunstâncias de cada operação de tratamento. O consentimento
+        poderá ser revogado quando essa for a hipótese legal utilizada,
+        sem prejuízo da licitude do tratamento realizado anteriormente.
+    </p>
+
 
     <h2>5. Dados de APIs do Google e integração opcional com Gmail</h2>
-    <p>Quando você conecta sua Conta Google e utiliza a aba opcional <strong>Gmail</strong> no Sazam Workspace, o aplicativo solicita exclusivamente os seguintes escopos:</p>
+
+    <p>
+        O Sazam Workspace disponibiliza uma integração opcional com
+        o Gmail. Quando o usuário decide conectar sua Conta Google
+        e utilizar a aba Gmail, o aplicativo poderá solicitar
+        permissões específicas para executar as funcionalidades
+        apresentadas na interface.
+    </p>
+
+    <p>
+        Os escopos correspondentes às funcionalidades descritas
+        nesta Política são:
+    </p>
+
     <ul>
-      <li><code>https://googleapis.com</code>: utilizado exclusivamente para listar e exibir mensagens da sua caixa de entrada e pastas dentro da aba Gmail quando você acessa essa seção.</li>
-      <li><code>https://googleapis.com</code>: utilizado exclusivamente para enviar e-mails redigidos e confirmados diretamente por você a partir da sua própria Conta Google.</li>
+        <li>
+            <strong>Leitura de mensagens:</strong>
+            <code>https://www.googleapis.com/auth/gmail.readonly</code>
+            — permite visualizar mensagens de e-mail e informações
+            relacionadas, de acordo com as permissões concedidas
+            pelo usuário.
+        </li>
+
+        <li>
+            <strong>Envio de mensagens:</strong>
+            <code>https://www.googleapis.com/auth/gmail.send</code>
+            — permite enviar e-mails em nome do usuário por meio
+            de sua própria Conta Google.
+        </li>
     </ul>
-    <p>Todas as requisições à API do Gmail são executadas diretamente no navegador do usuário (<em>client-side</em>) com o token OAuth da sessão. O conteúdo dos seus e-mails não é copiado nem armazenado em servidores externos da Sazam Tecnologia, não é vendido, não é compartilhado com terceiros, não é utilizado para publicidade e não é utilizado para treinar modelos de inteligência artificial.</p>
+
+    <p>
+        As permissões são utilizadas para disponibilizar as
+        funcionalidades de leitura e envio de mensagens dentro
+        da interface do Sazam Workspace.
+    </p>
+
+    <p>
+        O acesso à integração depende de uma ação afirmativa do usuário
+        e da autorização concedida por meio do procedimento de
+        autenticação e consentimento do Google. O usuário não é obrigado
+        a conectar o Gmail para utilizar as demais funcionalidades
+        independentes do Sazam Workspace.
+    </p>
+
+    <p>
+        As requisições à API do Gmail são realizadas diretamente
+        no navegador do usuário (client-side), utilizando o token
+        OAuth da sessão, conforme a implementação atual descrita
+        nesta Política.
+    </p>
+
+    <p>
+        De acordo com a arquitetura informada para a integração,
+        o conteúdo das mensagens não é copiado nem armazenado nos
+        servidores da Sazam Tecnologia, não é vendido, não é utilizado
+        para publicidade e não é utilizado para treinar modelos
+        de inteligência artificial.
+    </p>
+
+    <p>
+        A utilização de dados recebidos do Gmail fica limitada
+        à disponibilização das funcionalidades solicitadas pelo
+        próprio usuário. O acesso às mensagens não autoriza sua
+        utilização para finalidades incompatíveis com esta Política
+        ou com as regras do Google.
+    </p>
+
+    <p>
+        O usuário poderá deixar de utilizar a integração e revogar
+        as permissões concedidas ao aplicativo a qualquer momento,
+        por meio dos controles de segurança de sua Conta Google.
+    </p>
+
 
     <h2>6. Declaração de Uso Limitado do Google (Limited Use)</h2>
-    <p>O uso e a transferência pelo Sazam Workspace de informações recebidas das APIs do Google para qualquer outro aplicativo seguirão a Política de Dados do Usuário dos Serviços de API do Google, incluindo os requisitos de Uso Limitado (Limited Use).</p>
-    <p lang="en"><strong>Google API Services User Data Policy — Limited Use Disclosure:</strong> Sazam Workspace's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+    <p>
+        O uso e a transferência pelo Sazam Workspace de informações
+        recebidas das APIs do Google para qualquer outro aplicativo
+        seguirão a Política de Dados do Usuário dos Serviços de API
+        do Google, incluindo os requisitos de Uso Limitado
+        (Limited Use).
+    </p>
+
+    <p>
+        Os dados recebidos das APIs do Google serão utilizados somente
+        para fornecer ou aprimorar as funcionalidades relevantes,
+        visíveis e apresentadas ao usuário na interface do aplicativo,
+        respeitando as permissões concedidas e as políticas aplicáveis.
+    </p>
+
+    <p>
+        Essas informações não serão vendidas, utilizadas para
+        publicidade, transferidas a plataformas de anúncios ou
+        utilizadas para criar ou treinar modelos de inteligência
+        artificial de finalidade geral.
+    </p>
+
+    <p>
+        Qualquer compartilhamento permitido deverá observar as
+        condições estabelecidas pela política do Google, inclusive
+        as exceções aplicáveis a situações de segurança, cumprimento
+        de obrigações legais e fornecimento das funcionalidades
+        solicitadas pelo usuário.
+    </p>
+
+    <p>
+        <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong>
+        Sazam Workspace's use and transfer to any other app of
+        information received from Google APIs will adhere to the
+        Google API Services User Data Policy, including the
+        Limited Use requirements.
+    </p>
+
+    <p>
+        Para consultar a política oficial, acesse:
+        <a href="https://developers.google.com/terms/api-services-user-data-policy"
+           target="_blank"
+           rel="noopener noreferrer">
+            Google API Services User Data Policy
+        </a>.
+    </p>
+
 
     <h2>7. Infraestrutura, assistente de IA e compartilhamento</h2>
-    <p>Não comercializamos dados pessoais. Para operar o aplicativo, utilizamos infraestrutura em nuvem de terceiros apenas na medida necessária para cada recurso:</p>
+
+    <p>
+        A Sazam Tecnologia não comercializa dados pessoais.
+        Para operar os serviços, utiliza infraestrutura e ferramentas
+        de terceiros na medida necessária para disponibilizar
+        as funcionalidades correspondentes.
+    </p>
+
+    <p>Os serviços e fornecedores identificados nesta Política incluem:</p>
+
     <ul>
-      <li><strong>Google Firebase (Authentication, Cloud Firestore e Hosting):</strong> autenticação de usuários, hospedagem do site e armazenamento dos registros do workspace protegidos por regras de acesso por usuário.</li>
-      <li><strong>Google Gemini API:</strong> processa apenas o texto que você envia voluntariamente dentro da aba de assistente de IA para gerar a resposta solicitada.</li>
+        <li>
+            <strong>Google Firebase:</strong>
+            utilizado como infraestrutura tecnológica do Sazam Workspace,
+            incluindo Firebase Authentication para autenticação de
+            usuários, Cloud Firestore para armazenamento dos registros
+            do workspace e Firebase Hosting para hospedagem do aplicativo,
+            conforme a configuração efetivamente utilizada.
+            As regras de acesso do banco de dados são destinadas
+            a proteger os registros e restringir o acesso aos dados
+            correspondentes a cada usuário.
+        </li>
+
+        <li>
+            <strong>Google Gemini API:</strong>
+            utilizada pelo assistente de inteligência artificial
+            para processar o texto enviado voluntariamente pelo
+            usuário dentro da funcionalidade de IA e gerar a resposta
+            solicitada.
+        </li>
+
+        <li>
+            <strong>APIs do Google:</strong>
+            utilizadas nas integrações opcionais autorizadas pelo
+            usuário, incluindo a integração com o Gmail descrita
+            nesta Política.
+        </li>
     </ul>
 
+    <p>
+        Quando o usuário envia conteúdo ao assistente de IA, o texto
+        necessário para gerar a resposta é encaminhado ao serviço
+        correspondente. O usuário deve evitar inserir informações
+        pessoais sensíveis, credenciais, senhas ou dados de terceiros
+        que não sejam necessários para a solicitação.
+    </p>
+
+    <p>
+        O tratamento realizado por fornecedores externos também
+        está sujeito às políticas e condições próprias desses
+        fornecedores. A utilização de serviços de terceiros não
+        significa que a Sazam Tecnologia tenha acesso irrestrito
+        aos dados processados por eles.
+    </p>
+
+    <p>
+        Os fornecedores poderão tratar informações técnicas ou
+        operacionais necessárias à prestação de seus serviços,
+        conforme suas próprias condições, configurações e políticas.
+    </p>
+
+    <p>
+        Os dados pessoais poderão ser compartilhados com autoridades
+        públicas quando houver obrigação legal, ordem válida ou
+        necessidade de exercício regular de direitos, respeitados
+        os limites legais.
+    </p>
+
+    <p>
+        A utilização de provedores de infraestrutura que possam
+        processar dados fora do Brasil deverá observar as regras
+        aplicáveis à transferência internacional de dados previstas
+        na LGPD e na regulamentação da Autoridade Nacional de
+        Proteção de Dados (ANPD).
+    </p>
+
+
     <h2>8. Retenção, segurança e revogação</h2>
-    <p>Os dados do workspace permanecem salvos enquanto sua conta estiver ativa ou até que você exclua os itens ou solicite a remoção da conta. Adotamos conexão criptografada (HTTPS/TLS) e regras de segurança no banco de dados para isolar os registros de cada usuário.</p>
-    <p>Você pode sair da conta dentro do Sazam Workspace e revogar todas as permissões concedidas ao aplicativo a qualquer momento em <a href="https://google.com" target="_blank" rel="noopener noreferrer">https://google.com</a>.</p>
+
+    <p>
+        Os dados do workspace permanecem armazenados enquanto
+        a conta estiver ativa ou até que o usuário exclua os itens
+        correspondentes ou solicite a remoção da conta, respeitadas
+        as hipóteses legais que autorizem a conservação de
+        determinadas informações.
+    </p>
+
+    <p>
+        Quando a finalidade do tratamento for alcançada, os dados
+        deixarem de ser necessários ou ocorrer uma hipótese legal
+        de encerramento do tratamento, a Sazam Tecnologia adotará
+        as medidas cabíveis para eliminação, anonimização ou
+        conservação legalmente autorizada.
+    </p>
+
+    <p>
+        A conservação de determinados registros poderá ocorrer
+        quando necessária ao cumprimento de obrigações legais
+        ou regulatórias, ao exercício regular de direitos ou
+        às demais hipóteses previstas na legislação aplicável.
+    </p>
+
+    <p>
+        Adotamos medidas técnicas e administrativas destinadas
+        à proteção dos dados pessoais, incluindo:
+    </p>
+
+    <ul>
+        <li>Conexão criptografada por HTTPS/TLS;</li>
+        <li>
+            Regras de segurança no banco de dados destinadas
+            a restringir o acesso aos registros dos usuários;
+        </li>
+        <li>
+            Autenticação de usuários para acesso às contas;
+        </li>
+        <li>
+            Restrição do painel administrativo ao administrador
+            autorizado;
+        </li>
+        <li>
+            Utilização de mecanismos de autenticação e autorização
+            disponibilizados pela infraestrutura utilizada.
+        </li>
+    </ul>
+
+    <p>
+        Nenhum sistema conectado à internet pode garantir segurança
+        absoluta. Por isso, as medidas adotadas buscam reduzir riscos
+        de acesso não autorizado, perda, alteração, divulgação
+        ou tratamento inadequado dos dados.
+    </p>
+
+    <p>
+        O usuário poderá sair de sua conta diretamente pelo
+        Sazam Workspace e revogar as permissões concedidas
+        ao aplicativo em sua Conta Google, por meio das
+        configurações de segurança:
+    </p>
+
+    <p>
+        <a href="https://myaccount.google.com/permissions"
+           target="_blank"
+           rel="noopener noreferrer">
+            Gerenciar permissões de aplicativos na Conta Google
+        </a>.
+    </p>
+
+    <p>
+        A revogação das permissões do Google interrompe o acesso
+        futuro às funcionalidades que dependem daquela autorização,
+        mas não substitui necessariamente um pedido de exclusão
+        dos dados já armazenados no Sazam Workspace.
+    </p>
+
+    <p>
+        Para solicitar a exclusão da conta ou dos dados armazenados
+        na plataforma, o usuário poderá entrar em contato pelo
+        endereço de e-mail informado na seção 10.
+    </p>
+
 
     <h2>9. Seus direitos como titular (art. 18 da LGPD)</h2>
-    <p>Você pode solicitar confirmação de tratamento, acesso, correção, portabilidade, anonimização ou eliminação dos seus dados pessoais, além da revogação do consentimento, entrando em contato pelos canais abaixo.</p>
+
+    <p>
+        Nos termos da Lei Geral de Proteção de Dados Pessoais,
+        o titular poderá solicitar, conforme as condições
+        e limitações previstas na legislação:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Confirmação:</strong>
+            confirmação da existência de tratamento de seus
+            dados pessoais.
+        </li>
+
+        <li>
+            <strong>Acesso:</strong>
+            acesso aos dados pessoais tratados.
+        </li>
+
+        <li>
+            <strong>Correção:</strong>
+            correção de dados incompletos, inexatos ou desatualizados.
+        </li>
+
+        <li>
+            <strong>Anonimização, bloqueio ou eliminação:</strong>
+            solicitação dessas medidas em relação a dados
+            desnecessários, excessivos ou tratados em desconformidade
+            com a legislação.
+        </li>
+
+        <li>
+            <strong>Portabilidade:</strong>
+            solicitação de portabilidade dos dados a outro
+            fornecedor, observadas as condições e a regulamentação
+            aplicáveis.
+        </li>
+
+        <li>
+            <strong>Eliminação:</strong>
+            eliminação dos dados pessoais tratados com fundamento
+            no consentimento, ressalvadas as hipóteses legais
+            de conservação.
+        </li>
+
+        <li>
+            <strong>Informação sobre compartilhamento:</strong>
+            informação sobre as entidades públicas e privadas
+            com as quais os dados pessoais foram compartilhados.
+        </li>
+
+        <li>
+            <strong>Informação sobre consentimento:</strong>
+            informação sobre a possibilidade de não fornecer
+            consentimento e sobre as consequências da negativa,
+            quando aplicável.
+        </li>
+
+        <li>
+            <strong>Revogação do consentimento:</strong>
+            possibilidade de revogar o consentimento anteriormente
+            concedido, quando essa for a base legal utilizada.
+        </li>
+
+        <li>
+            <strong>Oposição:</strong>
+            possibilidade de se opor ao tratamento realizado
+            em desconformidade com a LGPD, quando aplicável.
+        </li>
+    </ul>
+
+    <p>
+        Para exercer esses direitos, o titular poderá encaminhar
+        uma solicitação ao canal de contato indicado na seção 10.
+    </p>
+
+    <p>
+        A solicitação poderá exigir informações razoáveis para
+        confirmação da identidade do titular, com a finalidade
+        de evitar que dados pessoais sejam fornecidos a pessoas
+        não autorizadas.
+    </p>
+
+    <p>
+        As solicitações serão analisadas e respondidas nos prazos
+        e condições estabelecidos pela legislação e pela
+        regulamentação aplicáveis.
+    </p>
+
+    <p>
+        O exercício dos direitos não elimina a possibilidade
+        de conservação de dados quando houver fundamento legal
+        para sua manutenção.
+    </p>
+
 
     <h2>10. Alterações e contato</h2>
-    <p>Esta política pode ser atualizada periodicamente, sempre com a data de revisão indicada no topo. Para dúvidas ou solicitações de privacidade, escreva para <code>contato@sazamtecnologia.site</code> (contato alternativo: <code>comercial.guilhermerodrigues@gmail.com</code>).</p>
-  </main>
-  <script src="assets/js/cookies.js" defer></script>
+
+    <p>
+        Esta Política de Privacidade poderá ser atualizada
+        periodicamente para refletir alterações nos serviços,
+        nas funcionalidades, na infraestrutura tecnológica,
+        nas práticas de tratamento de dados ou na legislação
+        aplicável.
+    </p>
+
+    <p>
+        A versão atualizada será publicada nesta página,
+        acompanhada da respectiva data de revisão.
+    </p>
+
+    <p>
+        Quando uma alteração representar mudança relevante
+        nas práticas de tratamento de dados pessoais, poderão
+        ser adotadas medidas adicionais de comunicação aos
+        usuários, conforme a natureza da alteração e as
+        exigências legais aplicáveis.
+    </p>
+
+    <p>
+        Para dúvidas, solicitações relacionadas à privacidade,
+        exercício dos direitos previstos na LGPD ou pedidos
+        de exclusão de dados, entre em contato:
+    </p>
+
+    <ul>
+        <li>
+            <strong>E-mail principal:</strong>
+            <a href="mailto:contato@sazamtecnologia.site">
+                contato@sazamtecnologia.site
+            </a>
+        </li>
+
+        <li>
+            <strong>Contato alternativo:</strong>
+            <a href="mailto:comercial.guilhermerodrigues@gmail.com">
+                comercial.guilhermerodrigues@gmail.com
+            </a>
+        </li>
+    </ul>
+
+    <p>
+        Ao encaminhar uma solicitação, informe o assunto
+        de maneira clara e descreva o pedido realizado.
+        Evite enviar senhas, tokens de autenticação ou
+        documentos pessoais desnecessários.
+    </p>
+
+
+    <div class="notice">
+        <strong>Compromisso com a privacidade</strong>
+        <p>
+            A Sazam Tecnologia busca tratar os dados pessoais
+            com responsabilidade, transparência e respeito
+            aos direitos dos usuários, limitando o tratamento
+            às finalidades informadas nesta Política e às
+            condições estabelecidas pela legislação aplicável.
+        </p>
+    </div>
+
+
+    <footer>
+        <p>
+            Política de Privacidade — Sazam Tecnologia e Sazam Workspace.
+        </p>
+
+        <p>
+            Última atualização: 29 de dezembro de 2026.
+        </p>
+
+        <p>
+            <a href="https://sazamtecnologia.site">
+                Sazam Tecnologia
+            </a>
+        </p>
+    </footer>
+
+</main>
+
 </body>
 </html>
+```
